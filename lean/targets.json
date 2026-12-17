@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010840-AA90-DoubleLogEdgeThresholdForTwoCyclesWithTheSameVertices",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9e4a7c3ab06b7404ccce8a4dd380a9756b4cce777329e41eadde8d8baba06e54",
+      "source": {
+        "revision": "a97b5efcf1f357d0f8372980141d94a442f4c338",
+        "path": "README.md",
+        "sha256": "507344039cc01329b042a738edef77a10b8016561aea7ca9b6af4a525a4095f3",
+        "authors": [
+          "Debsoumya Chakraborti",
+          "Oliver Janzer",
+          "Abhishek Methuku",
+          "Richard Montgomery"
+        ],
+        "locator": "Section 1, p. 4, “More on lower bounds and further related results,” last sentence of the first paragraph, specialized to two cycles.",
+        "prior_credit": "Paul Erdős posed the two-cycle extremal problem at the 1975 Aberdeen meeting, published as Problem 29 in 1976. The Pyber–Rödl–Szemerédi construction gives the double-logarithmic lower bound. Chakraborti, Janzer, Methuku, and Montgomery prove a polylogarithmic upper bound and ask whether the double-logarithmic upper bound holds."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist a constant $C>0$ and a positive integer $N$ such that for every integer $n\\ge N$, every simple undirected graph $G$ on $n$ vertices with at least $C n\\log\\log n$ edges contains two edge-disjoint cycles with exactly the same vertex set?",
+          "title": "Double-logarithmic edge threshold for two edge-disjoint cycles with the same vertex set",
+          "value": "An affirmative answer and the known lower bound would give the order of growth of the maximum edge count in Erdős Problems 585. The target makes the cycle pair, the common vertex set and the edge threshold explicit."
+        },
+        "zh": {
+          "statement": "是否存在常数 $C>0$ 和正整数 $N$，使得对每个整数 $n\\ge N$，任意一个有 $n$ 个顶点、至少有 $C n\\log\\log n$ 条边的简单无向图 $G$ 都含有两个顶点集完全相同且边不交的圈？",
+          "title": "顶点集相同且边不交的两个圈的双对数边数阈值",
+          "value": "若此问得到肯定答案，结合已知下界即可确定 Erdős 问题第 585 题中最大边数的增长阶。形式化目标明确规定了两个圈的公共顶点集、边不交条件及边数阈值。"
+        }
+      }
+    }
+  }
 }
